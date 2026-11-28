@@ -1,0 +1,2559 @@
+{
+ "company": {
+  "name": "CrackNCode",
+  "tagline": "Digital Solutions Studio",
+  "heroTitle": "People. Products.",
+  "heroAccent": "Progress.",
+  "heroText": "We are a small software studio from Bangladesh. Every system on this page was designed, built and deployed by our team, and most of them have a live demo you can open right now.",
+  "about": "We started CrackNCode with a simple belief — technology can do more than just solve problems. It can create opportunities, open new markets and build a better future.",
+  "mission": "To build innovative digital solutions that solve real problems and create opportunities for businesses everywhere.",
+  "vision": "To become a global technology ecosystem empowering businesses and individuals through automation, AI and digital innovation.",
+  "founded": "",
+  "revenue": "",
+  "revenueNote": "",
+  "phone": "",
+  "whatsapp": "8801516563876",
+  "email": "crackncode47@gmail.com",
+  "stats": [
+   {
+    "id": "total",
+    "label": "Systems built",
+    "source": "auto:total",
+    "suffix": "",
+    "show": true
+   },
+   {
+    "id": "live",
+    "label": "Live demos you can open",
+    "source": "auto:live",
+    "suffix": "",
+    "show": true
+   },
+   {
+    "id": "use",
+    "label": "Running for real customers",
+    "source": "auto:use",
+    "suffix": "",
+    "show": true
+   },
+   {
+    "id": "industries",
+    "label": "Industries served",
+    "source": "auto:industries",
+    "suffix": "",
+    "show": true
+   },
+   {
+    "id": "team",
+    "label": "Team members",
+    "source": "auto:team",
+    "suffix": "",
+    "show": false
+   },
+   {
+    "id": "revenue",
+    "label": "Revenue",
+    "source": "manual",
+    "prefix": "৳",
+    "value": "",
+    "suffix": "",
+    "show": false
+   }
+  ],
+  "aboutTitle": "Technology-Driven",
+  "aboutAccent": "Digital Growth",
+  "aboutTail": "Company",
+  "aboutText": "At CrackNCode, we're more than just a tech company — we're a team of creators, problem-solvers and growth partners. We build digital solutions that help businesses grow, automate operations and achieve long-term success.",
+  "whoTitle": "Different by Mindset,",
+  "whoAccent": "Driven by Purpose.",
+  "about2": "Today, we work with businesses of all sizes, from local shops to growing companies, helping them grow through smart software, digital strategy and automation.",
+  "purpose": "To make technology simple, accessible and impactful for everyone — from local businesses to global markets."
+ },
+ "industries": [
+  {
+   "id": "health",
+   "label": "Healthcare",
+   "icon": "cross"
+  },
+  {
+   "id": "retail",
+   "label": "Retail & Shops",
+   "icon": "cart"
+  },
+  {
+   "id": "services",
+   "label": "Services & Operations",
+   "icon": "briefcase"
+  },
+  {
+   "id": "edu",
+   "label": "Education",
+   "icon": "cap"
+  },
+  {
+   "id": "trade",
+   "label": "Trade & Field Sales",
+   "icon": "chart"
+  },
+  {
+   "id": "sales",
+   "label": "Sales & Marketing",
+   "icon": "chat"
+  },
+  {
+   "id": "apps",
+   "label": "Apps & Tools",
+   "icon": "spark"
+  }
+ ],
+ "team": [
+  {
+   "id": "arman",
+   "name": "Arman Tamim",
+   "role": "Founder & CEO",
+   "bio": "Turning ideas into real products that create opportunities.",
+   "photo": "",
+   "linkedin": "",
+   "github": "",
+   "visible": true,
+   "position": 0
+  },
+  {
+   "id": "amimul",
+   "name": "Amimul Ehsan",
+   "role": "Lead Engineer",
+   "bio": "Designs, builds and deploys the CrackNCode product line, from Go servers to Flutter apps.",
+   "photo": "",
+   "linkedin": "",
+   "github": "https://github.com/Amimul1234",
+   "visible": true,
+   "position": 1
+  }
+ ],
+ "milestones": [
+  {
+   "id": "m1",
+   "date": "Sep 2026",
+   "title": "MediHisab goes live",
+   "text": "Pharmacy accounts app opens to shops and enters the Play Store closed test.",
+   "state": "done"
+  },
+  {
+   "id": "m2",
+   "date": "Oct 2026",
+   "title": "A product line, not a project",
+   "text": "Restaurant, hardware, tailor, gym and clothing systems ship with public demos.",
+   "state": "done"
+  },
+  {
+   "id": "m3",
+   "date": "Oct 2026",
+   "title": "First paying operators",
+   "text": "A travel agency and a vending operator run their daily work on our servers.",
+   "state": "done"
+  },
+  {
+   "id": "m4",
+   "date": "Oct 2026",
+   "title": "Healthcare suite",
+   "text": "Hospital system, doctor call bell and telemedicine apps go live as demos.",
+   "state": "done"
+  },
+  {
+   "id": "m5",
+   "date": "Nov 2026",
+   "title": "Own domains for every demo",
+   "text": "Move every demo off test addresses and onto CrackNCode domains.",
+   "state": "next"
+  },
+  {
+   "id": "m6",
+   "date": "2027",
+   "title": "Pilot customers in every industry",
+   "text": "At least one paying business on each product line, with real stories on this page.",
+   "state": "next"
+  }
+ ],
+ "products": [
+  {
+   "id": "cleanerboy",
+   "name": "Cleaner Boy",
+   "bn": "ক্লিনার বয়",
+   "kind": "Laundry pickup and back office",
+   "industry": "services",
+   "promise": "Customers approve the real weighed price before a laundry washes anything.",
+   "who": "A Dhaka laundry and its customers. A second laundry brand now runs on the same system.",
+   "status": "use",
+   "statusLabel": "In use",
+   "brand": "#1F6F6A",
+   "logo": "/assets/logos/cleanerboy.webp",
+   "demoUrl": "https://cleanerboy.online",
+   "demoLabel": "Visit the shop",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/cleanerboy-1.webp",
+     "caption": "Customer home: leave the bag at the door"
+    },
+    {
+     "src": "/assets/work/cleanerboy-2.webp",
+     "caption": "Booking: choose a service, priced per kg or piece"
+    }
+   ],
+   "facts": [
+    "Customer books a pickup from the phone, the shop weighs the bag, the customer approves the price",
+    "QR bag tags printed from the back office",
+    "Shop staff app for the full order lifecycle",
+    "One codebase serves several laundries, each with its own database",
+    "100 endpoint checks run against the deployed server"
+   ],
+   "stack": [
+    "Go",
+    "Gin",
+    "MySQL",
+    "Next.js",
+    "Flutter",
+    "PWA"
+   ],
+   "keywords": "লন্ড্রি ধোলাই laundry",
+   "featured": true,
+   "visible": true,
+   "position": 0
+  },
+  {
+   "id": "safarkhata",
+   "name": "Safarkhata",
+   "bn": "সফরখাতা",
+   "kind": "Travel and Umrah agency system",
+   "industry": "services",
+   "promise": "Every passport, installment and receipt in a travel agency has a record, not a memory.",
+   "who": "Travel, ticketing and Hajj/Umrah agencies with a few staff and agents.",
+   "status": "use",
+   "statusLabel": "In use",
+   "brand": "#0F5A3D",
+   "logo": "/assets/logos/safarkhata.webp",
+   "demoUrl": "https://safarkhata.shishirbd.shop",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "",
+   "guide": "https://safarkhata.shishirbd.shop/guide",
+   "links": [],
+   "offer": "৳2,900 a month per agency, any number of staff; 14 days free after setup.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/safarkhata-a1.webp",
+     "caption": "Which passport is where: office, embassy or visa centre"
+    },
+    {
+     "src": "/assets/work/safarkhata-a2.webp",
+     "caption": "Every passport handover with date and receipt"
+    },
+    {
+     "src": "/assets/work/safarkhata-a3.webp",
+     "caption": "Installment schedule with what is due and late"
+    },
+    {
+     "src": "/assets/work/safarkhata-a4.webp",
+     "caption": "Dues reminder in one tap"
+    },
+    {
+     "src": "/assets/work/safarkhata-a5.webp",
+     "caption": "Numbered receipt for every payment"
+    },
+    {
+     "src": "/assets/work/safarkhata-a6.webp",
+     "caption": "Customer ledger: who paid what, who still owes"
+    },
+    {
+     "src": "/assets/work/safarkhata-a7.webp",
+     "caption": "Printed invoice with total, paid and due"
+    },
+    {
+     "src": "/assets/work/safarkhata-1.webp",
+     "caption": "Today: collections, overdue installments and upcoming departures"
+    },
+    {
+     "src": "/assets/work/safarkhata-2.webp",
+     "caption": "Visa board tracking each traveller's stage and days stuck"
+    }
+   ],
+   "facts": [
+    "Bookings, installments, customer ledger, agent commission and expenses",
+    "Passport custody: who holds each passport, with a receipt at every handover",
+    "Invoice and receipt printing, manpower files, quotes and manifests",
+    "Separate permissions for owner, sales agents, accountant and ops",
+    "The first agency has run on it since 22 October 2026"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "Vanilla JS"
+   ],
+   "keywords": "ট্রাভেল এজেন্সি হজ্জ উমরাহ পাসপোর্ট ভিসা travel",
+   "featured": true,
+   "visible": true,
+   "position": 1
+  },
+  {
+   "id": "medihisab",
+   "name": "MediHisab",
+   "bn": "মেডিহিসাব",
+   "kind": "Pharmacy accounting app",
+   "industry": "health",
+   "promise": "A pharmacy sees which medicine expires when and who owes what, on one phone.",
+   "who": "Pharmacy owners in Bangladesh.",
+   "status": "demo",
+   "statusLabel": "Live · Play closed test",
+   "brand": "#14386B",
+   "logo": "/assets/logos/medihisab.webp",
+   "demoUrl": "https://medihisab.duckdns.org",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Install the app and open a shop with your own number; the first 30 days are free.",
+   "guide": "",
+   "links": [
+    {
+     "label": "Download the Android app",
+     "url": "https://medihisab.duckdns.org/download"
+    }
+   ],
+   "offer": "৳499 a month after a free trial; pay by bKash.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/medihisab-a1.webp",
+     "caption": "Expiry list a month ahead"
+    },
+    {
+     "src": "/assets/work/medihisab-a2.webp",
+     "caption": "Which medicines expire when, in one list"
+    },
+    {
+     "src": "/assets/work/medihisab-a3.webp",
+     "caption": "Stock count for every medicine"
+    },
+    {
+     "src": "/assets/work/medihisab-a4.webp",
+     "caption": "Reorder list before it runs out"
+    },
+    {
+     "src": "/assets/work/medihisab-a5.webp",
+     "caption": "Type a name and the medicine comes up"
+    },
+    {
+     "src": "/assets/work/medihisab-a6.webp",
+     "caption": "Credit sale written in one tap"
+    },
+    {
+     "src": "/assets/work/medihisab-a7.webp",
+     "caption": "Who owes how much, at a glance"
+    },
+    {
+     "src": "/assets/work/medihisab-a8.webp",
+     "caption": "Each customer's credit history"
+    }
+   ],
+   "facts": [
+    "25,124 Bangladeshi medicines already loaded, with company, generic and price",
+    "Stock by batch with expiry warnings; the server refuses sales from expired batches",
+    "Customer credit book (বাকির খাতা) and daily sales",
+    "Supplier memos with 10+1 bonus units, dues per company and returns of expired stock"
+   ],
+   "stack": [
+    "Flutter",
+    "Java 21",
+    "Spring Boot",
+    "MySQL",
+    "Firebase"
+   ],
+   "keywords": "ফার্মেসি ফার্মেসী ওষুধ ঔষধ pharmacy medicine",
+   "featured": true,
+   "visible": true,
+   "position": 2
+  },
+  {
+   "id": "nirog",
+   "name": "Nirog",
+   "bn": "নিরোগ",
+   "kind": "Hospital management",
+   "industry": "health",
+   "promise": "Reception, doctors, lab, billing and pharmacy work from one record, and patients follow their serial on the phone.",
+   "who": "Private hospitals and clinics.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#0A6B58",
+   "logo": "/assets/logos/nirog.webp",
+   "demoUrl": "https://nirog.147.93.168.43.sslip.io/staff/",
+   "demoLabel": "Try it live",
+   "login": "shimultala-demo · nirog-demo-2026 · 01710000002",
+   "loginNote": "Hospital code, password and phone of the fictional demo hospital. It resets nightly.",
+   "guide": "https://nirog.147.93.168.43.sslip.io/manual/",
+   "links": [],
+   "offer": "A founding offer for the first 5 clinics.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/nirog-1.webp",
+     "caption": "Reception's OPD queue with the doctor's live now-serving board"
+    },
+    {
+     "src": "/assets/work/nirog-2.webp",
+     "caption": "Cash close: the day's takings by method, staff and receipt"
+    },
+    {
+     "src": "/assets/work/nirog-3.webp",
+     "caption": "Patient's phone shows their serial, who is in, and wait time"
+    }
+   ],
+   "facts": [
+    "Reception, doctor, nurse, lab, billing, pharmacy and owner roles",
+    "Allergy check on prescribing and selling, with an audited override",
+    "Patient app, staff workspace and platform console in one Go binary",
+    "Staff app in Bangla and English"
+   ],
+   "stack": [
+    "Go",
+    "PostgreSQL",
+    "Row-level security",
+    "TypeScript",
+    "PWA"
+   ],
+   "keywords": "হাসপাতাল ক্লিনিক ডাক্তার hospital clinic",
+   "featured": true,
+   "visible": true,
+   "position": 3
+  },
+  {
+   "id": "visit",
+   "name": "Visit",
+   "bn": "ভিজিট",
+   "kind": "Video doctor consultations",
+   "industry": "health",
+   "promise": "A doctor calls within 10 minutes, or the full fee goes back to the patient's wallet automatically.",
+   "who": "Patients anywhere in Bangladesh and BMDC-registered doctors.",
+   "status": "demo",
+   "statusLabel": "Live demo · test mode",
+   "brand": "#2340A8",
+   "logo": "/assets/logos/visit.svg",
+   "demoUrl": "https://visit-demo.dcampusbd.com",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Patient app and doctor app side by side in one browser tab. Doctors are fictional, payments are demo only, the code is 123456.",
+   "guide": "",
+   "links": [
+    {
+     "label": "Android apps (patient and doctor)",
+     "url": "https://visit.147.93.168.43.sslip.io"
+    }
+   ],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/visit-1.webp",
+     "caption": "Prescription with BMDC number and a QR anyone can verify"
+    },
+    {
+     "src": "/assets/work/visit-2.webp",
+     "caption": "Payment with the 10-minute refund promise"
+    },
+    {
+     "src": "/assets/work/visit-3.webp",
+     "caption": "Patient and doctor apps side by side in the web demo"
+    }
+   ],
+   "facts": [
+    "Real two-way video calls; drops to audio when the network is weak",
+    "BMDC telemedicine rules built in: drugs allowed on video, refills only, diagnosis required",
+    "Automatic refund if no doctor calls within 10 minutes",
+    "Admin board: doctor approval, refunds, payouts, prescription audit",
+    "Flutter patient and doctor apps tested end to end on an emulator with a live video peer"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "WebSocket",
+    "WebRTC",
+    "Flutter"
+   ],
+   "keywords": "ডাক্তার ভিডিও টেলিমেডিসিন telemedicine doctor",
+   "featured": true,
+   "visible": true,
+   "position": 4
+  },
+  {
+   "id": "pala",
+   "name": "Pala",
+   "bn": "পালা",
+   "kind": "Doctor's chamber call bell",
+   "industry": "health",
+   "promise": "Patients see the serial now being seen from home, so the chamber corridor stops filling up.",
+   "who": "Chamber doctors and their assistants.",
+   "status": "demo",
+   "statusLabel": "Live",
+   "brand": "#B86E0E",
+   "logo": "/assets/logos/pala.webp",
+   "demoUrl": "https://pala.147.93.168.43.sslip.io/demo",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "The demo chamber moves one patient every 3 minutes. Open it on a phone to see what a patient sees.",
+   "guide": "",
+   "links": [
+    {
+     "label": "Download the Android app",
+     "url": "https://pala.147.93.168.43.sslip.io/download"
+    }
+   ],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/pala-1.webp",
+     "caption": "The bell: one tap calls the next patient"
+    },
+    {
+     "src": "/assets/work/pala-2.webp",
+     "caption": "Patient page: the serial being seen, live"
+    },
+    {
+     "src": "/assets/work/pala-3.webp",
+     "caption": "Landing page with the live demo"
+    }
+   ],
+   "facts": [
+    "One phone runs the chamber: give a serial, call the next one, mark late or on a break",
+    "Patients check the live serial from a link or the poster QR, no app needed",
+    "No patient name or phone ever leaves the doctor's phone",
+    "Taps made offline are queued and sent when the network returns",
+    "18 server tests, including two taps at once advancing the queue only once"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "Flutter",
+    "Caddy"
+   ],
+   "keywords": "ডাক্তার চেম্বার সিরিয়াল doctor serial",
+   "featured": false,
+   "visible": true,
+   "position": 5
+  },
+  {
+   "id": "akhra",
+   "name": "Akhra",
+   "bn": "আখড়া",
+   "kind": "Gym access and billing",
+   "industry": "services",
+   "promise": "The door knows who has paid, and the desk knows who is drifting away.",
+   "who": "Gym owners and front desks.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#3A3D42",
+   "logo": "/assets/logos/akhra.svg",
+   "demoUrl": "https://akhra.147.93.168.43.sslip.io",
+   "demoLabel": "Try it live",
+   "login": "01700000001 / akhra1234",
+   "loginNote": "Already filled in on the sign-in form. Sample data resets nightly.",
+   "guide": "",
+   "links": [],
+   "offer": "First month free, then ৳3,000 a month.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/akhra-1.webp",
+     "caption": "Today: who is inside, takings, dues and who to call"
+    },
+    {
+     "src": "/assets/work/akhra-2.webp",
+     "caption": "Door log: every card tap with time and decision"
+    },
+    {
+     "src": "/assets/work/akhra-3.webp",
+     "caption": "Retention: members who stopped coming, with renewal money at risk"
+    }
+   ],
+   "facts": [
+    "Members tap an RFID card at the door and the door decides",
+    "Fee dues shown at the desk; members who stopped coming listed with money at risk",
+    "Works with a ~৳1,500 USB card reader",
+    "Bangla-first interface with Bangla digits"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "Next.js",
+    "TypeScript",
+    "RFID"
+   ],
+   "keywords": "জিম gym fitness",
+   "featured": true,
+   "visible": true,
+   "position": 6
+  },
+  {
+   "id": "mezban",
+   "name": "Mezban",
+   "bn": "মেজবান",
+   "kind": "Restaurant management",
+   "industry": "services",
+   "promise": "Waiters, kitchen and cashier work from one order, and the owner reads the day's numbers.",
+   "who": "Restaurants with waiters, a kitchen and a cash counter.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#0E5A52",
+   "logo": "/assets/logos/mezban.webp",
+   "demoUrl": "https://demo.147.93.168.43.sslip.io",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "One-tap demo roles: waiter, kitchen, cashier, owner. The sample restaurant rebuilds nightly.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/mezban-3.webp",
+     "caption": "Waiter taking a table's order on a phone"
+    },
+    {
+     "src": "/assets/work/mezban-1.webp",
+     "caption": "Owner reports: takings, VAT, bills and sales by hour"
+    },
+    {
+     "src": "/assets/work/mezban-2.webp",
+     "caption": "Stock screen with reorder warnings for low ingredients"
+    }
+   ],
+   "facts": [
+    "Kitchen screen gets tickets the moment a waiter sends them",
+    "VAT 15% and service charge with a Mushak 6.3 style invoice",
+    "Bangla interface with 1,144 translated strings",
+    "Demo seeded with 14 days of history through the real billing engine"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "PWA",
+    "Server-sent events"
+   ],
+   "keywords": "রেস্তোরাঁ রেস্টুরেন্ট restaurant pos",
+   "featured": true,
+   "visible": true,
+   "position": 7
+  },
+  {
+   "id": "alna",
+   "name": "Alna",
+   "bn": "আলনা",
+   "kind": "Clothing showroom POS",
+   "industry": "retail",
+   "promise": "Know which size and colour is left, and catch cash that goes missing.",
+   "who": "Clothing showrooms with a counter PC or tablet and a barcode scanner.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#2B3A8C",
+   "logo": "/assets/logos/alna.webp",
+   "demoUrl": "https://cloth.shishirbd.shop",
+   "demoLabel": "Try it live",
+   "login": "PIN 1234 · 2222 · 3333",
+   "loginNote": "Enter as owner, manager or cashier in one tap. These are the approval PINs.",
+   "guide": "https://cloth.shishirbd.shop/manual/",
+   "links": [],
+   "offer": "Price on request.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/alna-a1.webp",
+     "caption": "Pieces left by size and colour"
+    },
+    {
+     "src": "/assets/work/alna-a2.webp",
+     "caption": "Find an old bill by memo number or phone"
+    },
+    {
+     "src": "/assets/work/alna-a3.webp",
+     "caption": "Exchange with a reason in one tap"
+    },
+    {
+     "src": "/assets/work/alna-a4.webp",
+     "caption": "Credit note when the size is not in stock"
+    },
+    {
+     "src": "/assets/work/alna-a5.webp",
+     "caption": "Cash and bKash on one memo"
+    },
+    {
+     "src": "/assets/work/alna-a6.webp",
+     "caption": "Voided memos logged with the reason"
+    },
+    {
+     "src": "/assets/work/alna-a7.webp",
+     "caption": "Cash short goes into the audit"
+    },
+    {
+     "src": "/assets/work/alna-a8.webp",
+     "caption": "Stock running out, size by size"
+    }
+   ],
+   "facts": [
+    "Size × colour stock matrix and barcode labels",
+    "Exchange credit notes and split payment",
+    "Staff-theft audit; cashiers never see cost",
+    "Bangla user guide with screenshots and a 12-step self-check"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "PWA",
+    "IndexedDB"
+   ],
+   "keywords": "কাপড় শোরুম পোশাক clothing pos",
+   "featured": true,
+   "visible": true,
+   "position": 8
+  },
+  {
+   "id": "malkhana",
+   "name": "Malkhana",
+   "bn": "মালখানা",
+   "kind": "Hardware shop POS",
+   "industry": "retail",
+   "promise": "Staff sell cement and rod; only the owner sees cost, profit and the theft audit.",
+   "who": "Hardware and building-material shops with godowns.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#1B232C",
+   "logo": "/assets/logos/malkhana.webp",
+   "demoUrl": "https://malkhana.147.93.168.43.sslip.io",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "One-tap demo roles: owner, manager, counter, godown. Each gets a private 24-hour shop.",
+   "guide": "https://malkhana.147.93.168.43.sslip.io/watch/",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/malkhana-1.webp",
+     "caption": "Owner's day book: today's sales, locked profit and seven-day bars"
+    },
+    {
+     "src": "/assets/work/malkhana-2.webp",
+     "caption": "Lock grid deciding which role sees cost and profit"
+    },
+    {
+     "src": "/assets/work/malkhana-3.webp",
+     "caption": "Audit by staff with below-cost sales flagged"
+    }
+   ],
+   "facts": [
+    "Cost and profit are stripped on the server for every role except the owner",
+    "Audit flags below-cost sales, voids, discounts and transfer shortages",
+    "Stock across the shop and several godowns",
+    "Bangla and English interface"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "PWA",
+    "IndexedDB"
+   ],
+   "keywords": "হার্ডওয়্যার সিমেন্ট রড hardware pos",
+   "featured": false,
+   "visible": true,
+   "position": 9
+  },
+  {
+   "id": "fita",
+   "name": "Fita",
+   "bn": "ফিতা",
+   "kind": "Tailor shop system",
+   "industry": "retail",
+   "promise": "No more lost measurement books or forgotten Eid delivery dates.",
+   "who": "Tailor shops: the counter, the owner's phone and the workshop.",
+   "status": "demo",
+   "statusLabel": "Live demo · sign-up open",
+   "brand": "#1E2F6B",
+   "logo": "/assets/logos/fita.webp",
+   "demoUrl": "https://fita.147.93.168.43.sslip.io",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "One-tap demo roles: owner, counter, karigor. Each visitor gets a private sandbox shop.",
+   "guide": "https://fita.147.93.168.43.sslip.io/watch/demo/",
+   "links": [],
+   "offer": "Sign-up is open and you can run it yourself; price on request.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/fita-a1.webp",
+     "caption": "Cutting, sewing, ready: every order at a glance"
+    },
+    {
+     "src": "/assets/work/fita-a2.webp",
+     "caption": "Workload for the next 14 days before taking an order"
+    },
+    {
+     "src": "/assets/work/fita-a3.webp",
+     "caption": "Measurements saved per customer"
+    },
+    {
+     "src": "/assets/work/fita-a4.webp",
+     "caption": "Ready message over WhatsApp"
+    },
+    {
+     "src": "/assets/work/fita-a5.webp",
+     "caption": "Karigor sees their own work and pay"
+    },
+    {
+     "src": "/assets/work/fita-a6.webp",
+     "caption": "Dues reminder in one tap"
+    },
+    {
+     "src": "/assets/work/fita-a7.webp",
+     "caption": "Late orders flagged first"
+    },
+    {
+     "src": "/assets/work/fita-1.webp",
+     "caption": "Owner home: today's sales, dues, late orders and karigor load"
+    }
+   ],
+   "facts": [
+    "Customers, measurements, orders with delivery dates, karigor work and dues",
+    "Works offline on the counter",
+    "Prints 80 mm and 58 mm receipts, an A5 memo and a price-free karigor slip",
+    "Bangla SMS when an order is taken and when it is ready"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "PWA",
+    "IndexedDB"
+   ],
+   "keywords": "দর্জি টেইলার্স tailor",
+   "featured": false,
+   "visible": true,
+   "position": 10
+  },
+  {
+   "id": "halkhata",
+   "name": "Halkhata Super Shop",
+   "bn": "হালখাতা সুপার শপ",
+   "kind": "Supermarket POS",
+   "industry": "retail",
+   "promise": "Fast billing at the counter, and a cash drawer that matches at night.",
+   "who": "Super shops and grocery stores with one or more counters.",
+   "status": "proto",
+   "statusLabel": "Prototype · pilot shops wanted",
+   "brand": "#4A3AA8",
+   "logo": "/assets/logos/halkhata.webp",
+   "demoUrl": "https://halkhata.shishirbd.shop/supershop/",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "",
+   "guide": "https://halkhata.shishirbd.shop",
+   "links": [],
+   "offer": "Looking for pilot shops; setup and the first week handled in person. Price depends on the number of counters.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/halkhata-a1.webp",
+     "caption": "Free-item offers priced on the bill"
+    },
+    {
+     "src": "/assets/work/halkhata-a2.webp",
+     "caption": "Customer sees the savings on the counter screen"
+    },
+    {
+     "src": "/assets/work/halkhata-a3.webp",
+     "caption": "Change and bKash handled on the bill"
+    },
+    {
+     "src": "/assets/work/halkhata-a4.webp",
+     "caption": "Receipt with VAT, discount and change"
+    },
+    {
+     "src": "/assets/work/halkhata-a5.webp",
+     "caption": "Manager PIN to remove an item from a bill"
+    },
+    {
+     "src": "/assets/work/halkhata-a6.webp",
+     "caption": "Shift close: notes counted against the system"
+    },
+    {
+     "src": "/assets/work/halkhata-a7.webp",
+     "caption": "Cash short? It shows at once"
+    },
+    {
+     "src": "/assets/work/halkhata-a8.webp",
+     "caption": "Owner sees every void from home"
+    }
+   ],
+   "facts": [
+    "Offers like buy one get one priced automatically on the bill",
+    "Manager PIN for voids, with every void logged",
+    "Shift close counts notes against what the system expects",
+    "The small-shop mode is a separate Android app that already works fully offline"
+   ],
+   "stack": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Flutter (small-shop app)"
+   ],
+   "keywords": "সুপার শপ মুদি দোকান পিওএস grocery pos",
+   "featured": false,
+   "visible": true,
+   "position": 11
+  },
+  {
+   "id": "garighor",
+   "name": "Garighor",
+   "bn": "গাড়িঘর",
+   "kind": "Car showroom marketplace and ERP",
+   "industry": "retail",
+   "promise": "Buyers see verified showroom cars with the price written; every call becomes a lead.",
+   "who": "Reconditioned car showrooms and importers.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#E09A1C",
+   "logo": "/assets/logos/garighor.svg",
+   "demoUrl": "https://garighor.shishirbd.shop",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [
+    {
+     "label": "Showroom back office demo",
+     "url": "https://garighor.shishirbd.shop/office/?demo=owner"
+    }
+   ],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/garighor-1.webp",
+     "caption": "Public site: cars with price and papers in the open"
+    },
+    {
+     "src": "/assets/work/garighor-2.webp",
+     "caption": "Showroom office: calls to make and import money"
+    },
+    {
+     "src": "/assets/work/garighor-3.webp",
+     "caption": "Desktop home page"
+    }
+   ],
+   "facts": [
+    "Photo-first public site modelled on the big car marketplaces",
+    "Every WhatsApp or call tap lands as a lead in the showroom's inbox",
+    "Import view from Japan to port to showroom, with LC and money tracking",
+    "Chassis share link for a buyer"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "JavaScript",
+    "Docker"
+   ],
+   "keywords": "গাড়ি শোরুম car",
+   "featured": false,
+   "visible": true,
+   "position": 12
+  },
+  {
+   "id": "thaba",
+   "name": "Thaba",
+   "bn": "থাবা",
+   "kind": "Pet shop online store",
+   "industry": "retail",
+   "promise": "A pet shop reminds each customer before the cat food runs out.",
+   "who": "Pet shops and pet food sellers on Facebook.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#C8962B",
+   "logo": "/assets/logos/thaba.svg",
+   "demoUrl": "https://thaba.shishirbd.shop/demo",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "The shop owner's panel opens in one tap, no login.",
+   "guide": "",
+   "links": [
+    {
+     "label": "Shop owner's panel",
+     "url": "https://thaba.shishirbd.shop/demo/admin"
+    }
+   ],
+   "offer": "Free up to 30 products. Shop plan ৳499 a month; the first 20 shops get the first month free and their products uploaded for them.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/thaba-1.webp",
+     "caption": "Store remembers each pet and what it eats"
+    },
+    {
+     "src": "/assets/work/thaba-2.webp",
+     "caption": "Refill clock: how many days a pack lasts"
+    },
+    {
+     "src": "/assets/work/thaba-3.webp",
+     "caption": "Best sellers with real product photos"
+    },
+    {
+     "src": "/assets/work/thaba-4.webp",
+     "caption": "Batch and expiry shown on every pack"
+    },
+    {
+     "src": "/assets/work/thaba-5.webp",
+     "caption": "Owner's today list with ready reminders"
+    },
+    {
+     "src": "/assets/work/thaba-6.webp",
+     "caption": "Deworming and vaccine dates per pet"
+    }
+   ],
+   "facts": [
+    "A refill clock per customer, worked out from pack size and pet weight",
+    "Owner's today list with ready Bangla WhatsApp and SMS reminders",
+    "Batch and expiry shown on every pack",
+    "Cash-on-delivery friendly repeat orders"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "Vanilla JS"
+   ],
+   "keywords": "পেট শপ বিড়াল কুকুর pet",
+   "featured": false,
+   "visible": true,
+   "position": 13
+  },
+  {
+   "id": "hatbodol",
+   "name": "Hatbodol",
+   "bn": "হাতবদল",
+   "kind": "Courier company system",
+   "industry": "services",
+   "promise": "Every parcel and every cash-on-delivery taka always has one holder.",
+   "who": "Small courier companies: merchants, hub, riders and the owner.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#123F7A",
+   "logo": "/assets/logos/hatbodol.webp",
+   "demoUrl": "https://courier.shishirbd.shop/demo?as=merchant&tour=1",
+   "demoLabel": "Try it live",
+   "login": "01711000001 / demo1234",
+   "loginNote": "Or enter any role in one tap; a guided tour starts on its own.",
+   "guide": "https://courier.shishirbd.shop/manual",
+   "links": [],
+   "offer": "Looking for a pilot courier company.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/hatbodol-a1.webp",
+     "caption": "Where the parcel is, on the phone"
+    },
+    {
+     "src": "/assets/work/hatbodol-a2.webp",
+     "caption": "Who holds the parcel, from pickup to delivery"
+    },
+    {
+     "src": "/assets/work/hatbodol-a3.webp",
+     "caption": "Can't deliver needs a logged call"
+    },
+    {
+     "src": "/assets/work/hatbodol-a4.webp",
+     "caption": "Parcels held too long turn red"
+    },
+    {
+     "src": "/assets/work/hatbodol-a5.webp",
+     "caption": "COD cash counted before it is settled"
+    },
+    {
+     "src": "/assets/work/hatbodol-a6.webp",
+     "caption": "Short cash caught at the counter"
+    },
+    {
+     "src": "/assets/work/hatbodol-a7.webp",
+     "caption": "Merchant sees where their money is"
+    },
+    {
+     "src": "/assets/work/hatbodol-a8.webp",
+     "caption": "No payout without a TrxID"
+    }
+   ],
+   "facts": [
+    "A scan at every handover, so each parcel has one holder",
+    "A rider's \"delivered\" is a claim until the hub counts the cash",
+    "\"Couldn't deliver\" needs a logged call first",
+    "Web panels plus a Flutter rider app; one rules engine shared by server and browser"
+   ],
+   "stack": [
+    "Node.js",
+    "SQLite",
+    "Flutter",
+    "Docker"
+   ],
+   "keywords": "কুরিয়ার পার্সেল courier delivery",
+   "featured": true,
+   "visible": true,
+   "position": 14
+  },
+  {
+   "id": "maath",
+   "name": "Maath",
+   "bn": "মাঠ",
+   "kind": "Field-sales (SR) tracker",
+   "industry": "trade",
+   "promise": "Every SR closes the day with stock and cash matched, and each shop gets an SMS receipt.",
+   "who": "Distributors and companies with sales representatives on the road.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#00694A",
+   "logo": "/assets/logos/maath.webp",
+   "demoUrl": "https://maath.shishirbd.shop",
+   "demoLabel": "Try it live",
+   "login": "01711000001 · code 123456",
+   "loginNote": "Demo owner. SR phones are 01811000001 to 01811000006 with the same code.",
+   "guide": "",
+   "links": [],
+   "offer": "Price not set yet.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/maath-1.webp",
+     "caption": "SR starts the day with the stock to load"
+    },
+    {
+     "src": "/assets/work/maath-2.webp",
+     "caption": "Cash, bKash or credit at each shop"
+    },
+    {
+     "src": "/assets/work/maath-3.webp",
+     "caption": "Sale done: the shop gets an SMS receipt"
+    },
+    {
+     "src": "/assets/work/maath-4.webp",
+     "caption": "Day closed with stock and cash matched"
+    },
+    {
+     "src": "/assets/work/maath-5.webp",
+     "caption": "Office view of every SR's day"
+    }
+   ],
+   "facts": [
+    "Day-end stock and cash reconciliation for every SR",
+    "SMS receipt to the shop as a witness",
+    "Flutter app for SRs, web office for the company",
+    "One server for many companies; sales mode and routes are settings"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "Flutter",
+    "PWA"
+   ],
+   "keywords": "এসআর ডিস্ট্রিবিউটর sr distributor",
+   "featured": false,
+   "visible": true,
+   "position": 15
+  },
+  {
+   "id": "chimni",
+   "name": "Chimni",
+   "bn": "চিমনি",
+   "kind": "Brick kiln ledger",
+   "industry": "trade",
+   "promise": "A kiln owner sees every truck, every buyer's due and every advance from the phone.",
+   "who": "Brick kiln owners and managers.",
+   "status": "demo",
+   "statusLabel": "Live demo · Play closed test",
+   "brand": "#C8410C",
+   "logo": "/assets/logos/chimni.webp",
+   "demoUrl": "https://chimni.147.93.168.43.sslip.io",
+   "demoLabel": "Try it live",
+   "login": "01711402215 · code 123456",
+   "loginNote": "Demo kiln owner, inside the Android app.",
+   "guide": "https://chimni.147.93.168.43.sslip.io/manual/",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/chimni-a1.webp",
+     "caption": "Which grade of brick, how many thousand"
+    },
+    {
+     "src": "/assets/work/chimni-a2.webp",
+     "caption": "Every truck's challan and dues"
+    },
+    {
+     "src": "/assets/work/chimni-a3.webp",
+     "caption": "Who owes, and for how many days"
+    },
+    {
+     "src": "/assets/work/chimni-a4.webp",
+     "caption": "Owner approves a challan change"
+    },
+    {
+     "src": "/assets/work/chimni-a5.webp",
+     "caption": "Kiln cash, on the phone"
+    },
+    {
+     "src": "/assets/work/chimni-a6.webp",
+     "caption": "Advances over the limit need the owner"
+    },
+    {
+     "src": "/assets/work/chimni-a7.webp",
+     "caption": "Works without internet"
+    }
+   ],
+   "facts": [
+    "Trucks, buyers and partners' withdrawals in one ledger",
+    "Phone-first Bangla app that works offline",
+    "Owner approval for changes after the day is closed",
+    "Full Bangla manual with real screenshots"
+   ],
+   "stack": [
+    "Go",
+    "Flutter",
+    "SQLite"
+   ],
+   "keywords": "ইটভাটা ইট brick kiln",
+   "featured": false,
+   "visible": true,
+   "position": 16
+  },
+  {
+   "id": "tirish",
+   "name": "Tirish",
+   "bn": "তিরিশ",
+   "kind": "Poultry dealer credit book",
+   "industry": "trade",
+   "promise": "A feed dealer knows what each farmer owes per batch of birds until the batch is sold.",
+   "who": "Poultry feed dealers.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#17427E",
+   "logo": "/assets/logos/tirish.svg",
+   "demoUrl": "https://tirish.dcampusbd.com",
+   "demoLabel": "Try it live",
+   "login": "bogura · 01711000000 / namuja-bosta-2026",
+   "loginNote": "Shop, phone, password. The demo shop resets every night.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "Built and tested; waiting for a first dealer.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/tirish-1.webp",
+     "caption": "Dealer home: money out with farmers, batches past sale date"
+    },
+    {
+     "src": "/assets/work/tirish-2.webp",
+     "caption": "Farmer batch sheet with feed, medicine and cash entries"
+    }
+   ],
+   "facts": [
+    "All money stored as whole poisha, including on the wire",
+    "Android app with an offline outbox",
+    "No outside requests: fonts bundled, no dependencies"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "PWA",
+    "Kotlin"
+   ],
+   "keywords": "মুরগি পোল্ট্রি খাদ্য poultry feed",
+   "featured": false,
+   "visible": true,
+   "position": 17
+  },
+  {
+   "id": "chaka",
+   "name": "Chaka",
+   "bn": "চাকা",
+   "kind": "Garage daily rent book",
+   "industry": "trade",
+   "promise": "A garage collects every easy-bike's daily rent and sees each driver's arrears.",
+   "who": "Garages that rent easy-bikes, battery rickshaws and autos by the day.",
+   "status": "proto",
+   "statusLabel": "Prototype · app built",
+   "brand": "#3C4248",
+   "logo": "/assets/logos/chaka.svg",
+   "demoUrl": "https://chaka.dcampusbd.com",
+   "demoLabel": "Try the prototype",
+   "login": "",
+   "loginNote": "45 days of a demo garage. Switch owner or manager and go offline from the side panel.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "Built and tested; waiting for a walk-through on a real phone.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/chaka-1.webp",
+     "caption": "Tonight's rent collection with one-tap amounts per vehicle"
+    },
+    {
+     "src": "/assets/work/chaka-2.webp",
+     "caption": "Driver page: arrears built day by day"
+    },
+    {
+     "src": "/assets/work/chaka-3.webp",
+     "caption": "Monthly accounts: collected, off days, expenses, profit"
+    }
+   ],
+   "facts": [
+    "One data file per garage, so data never crosses garages",
+    "Works offline and syncs each entry exactly once",
+    "Manager limits enforced by the server"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "Flutter"
+   ],
+   "keywords": "ইজিবাইক গ্যারেজ ভাড়া garage",
+   "featured": false,
+   "visible": true,
+   "position": 18
+  },
+  {
+   "id": "upasthit",
+   "name": "Upasthit",
+   "bn": "উপস্থিত",
+   "kind": "Geo-fenced attendance",
+   "industry": "trade",
+   "promise": "Staff check in with one tap from inside the office area, and the owner sees everyone.",
+   "who": "Small businesses and offices.",
+   "status": "demo",
+   "statusLabel": "Live · Play closed test",
+   "brand": "#2343B8",
+   "logo": "/assets/logos/upasthit.svg",
+   "demoUrl": "https://upasthit.dcampusbd.com",
+   "demoLabel": "Try it live",
+   "login": "Join code 246810",
+   "loginNote": "In the Android app; it opens your own demo office.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/upasthit-1.webp",
+     "caption": "Today screen after a selfie check-in inside the office fence"
+    },
+    {
+     "src": "/assets/work/upasthit-2.webp",
+     "caption": "Check-in evidence: fence, accuracy, real location, selfie, server time"
+    },
+    {
+     "src": "/assets/work/upasthit-3.webp",
+     "caption": "Outside the fence: 800 metres away, request instead"
+    }
+   ],
+   "facts": [
+    "Layered check-in: automatic, confirm, selfie, or a request",
+    "Owner sees everyone on a web board",
+    "147 of 147 production API checks passed",
+    "Daily database and selfie backups kept 14 days"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "Flutter",
+    "Caddy"
+   ],
+   "keywords": "হাজিরা উপস্থিতি attendance",
+   "featured": false,
+   "visible": true,
+   "position": 19
+  },
+  {
+   "id": "prangon",
+   "name": "Prangon",
+   "bn": "প্রাঙ্গণ",
+   "kind": "School website builder",
+   "industry": "edu",
+   "promise": "A school publishes its own website, in the government format, from a phone.",
+   "who": "Head teachers and school committees.",
+   "status": "demo",
+   "statusLabel": "Live",
+   "brand": "#1E5B4B",
+   "logo": "/assets/logos/prangon.webp",
+   "demoUrl": "https://prangon.dcampusbd.com",
+   "demoLabel": "Try it live",
+   "login": "01700000001 / prangon-demo",
+   "loginNote": "Demo school login for the app.",
+   "guide": "",
+   "links": [
+    {
+     "label": "Sample school website",
+     "url": "https://shapla-high.prangon.dcampusbd.com"
+    }
+   ],
+   "offer": "90 days free after the first publish, then ৳400 a month or ৳3,600 a year.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/prangon-2.webp",
+     "caption": "School app home: subscription, site link and DSHE checklist"
+    },
+    {
+     "src": "/assets/work/prangon-1.webp",
+     "caption": "Kindergarten demo site rendered from the Khata template"
+    },
+    {
+     "src": "/assets/work/prangon-3.webp",
+     "caption": "High school demo site in the government Promito format"
+    }
+   ],
+   "facts": [
+    "The DSHE required-items checklist, each item linked to its editor",
+    "4 templates, including the government format with the 10 DSHE menus",
+    "Custom domain verified end to end with an HTTPS certificate in about 7 seconds",
+    "Pay yearly or monthly by bKash, Nagad or bank"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "Flutter",
+    "Caddy"
+   ],
+   "keywords": "স্কুল ওয়েবসাইট school website",
+   "featured": false,
+   "visible": true,
+   "position": 20
+  },
+  {
+   "id": "daksho",
+   "name": "Daksho",
+   "bn": "দক্ষ",
+   "kind": "Training centre system",
+   "industry": "edu",
+   "promise": "Every installment is collected before the certificate goes out.",
+   "who": "Computer and skills training centres.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#1D4ED8",
+   "logo": "/assets/logos/daksho.webp",
+   "demoUrl": "https://daksho.shishirbd.shop",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "",
+   "guide": "https://daksho.shishirbd.shop/manual/",
+   "links": [],
+   "offer": "Price on request.",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/daksho-a1.webp",
+     "caption": "Half the fee today, the rest after class 22"
+    },
+    {
+     "src": "/assets/work/daksho-a2.webp",
+     "caption": "TrxID receipts that cannot be deleted"
+    },
+    {
+     "src": "/assets/work/daksho-a3.webp",
+     "caption": "Old dues aged at a glance"
+    },
+    {
+     "src": "/assets/work/daksho-a4.webp",
+     "caption": "Reminder SMS within 70 characters"
+    },
+    {
+     "src": "/assets/work/daksho-a5.webp",
+     "caption": "No certificate while dues remain"
+    },
+    {
+     "src": "/assets/work/daksho-a6.webp",
+     "caption": "Certificates verified by QR"
+    },
+    {
+     "src": "/assets/work/daksho-a7.webp",
+     "caption": "Lab seat map for each batch"
+    }
+   ],
+   "facts": [
+    "Admission with photo and documents, and a lab seat map",
+    "Installment plans tied to classes, such as half after class 22",
+    "bKash and Nagad TrxID receipts that cannot be deleted",
+    "QR attendance from the ID card with guardian SMS",
+    "Certificate blocked while dues remain, verified by QR"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "JavaScript"
+   ],
+   "keywords": "ট্রেনিং সেন্টার কম্পিউটার training",
+   "featured": false,
+   "visible": true,
+   "position": 21
+  },
+  {
+   "id": "tuitiondesk",
+   "name": "Tuition Desk",
+   "bn": "টিউশন ডেস্ক",
+   "kind": "Tuition media back office",
+   "industry": "edu",
+   "promise": "A tuition media knows which tutor owes which fee, and when.",
+   "who": "Home-tutor agencies (tuition media).",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#1F2F66",
+   "logo": "/assets/logos/tuitiondesk.webp",
+   "demoUrl": "https://tuitionmedia.shishirbd.shop/app/?demo=owner",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Opens straight into the owner demo, no code needed.",
+   "guide": "https://tuitionmedia.shishirbd.shop",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/tuitiondesk-a1.webp",
+     "caption": "Every media fee in one place"
+    },
+    {
+     "src": "/assets/work/tuitiondesk-a2.webp",
+     "caption": "When each fee is due, written down"
+    },
+    {
+     "src": "/assets/work/tuitiondesk-a3.webp",
+     "caption": "Confirmation letter to tutor and guardian"
+    },
+    {
+     "src": "/assets/work/tuitiondesk-a4.webp",
+     "caption": "A receipt for every payment"
+    },
+    {
+     "src": "/assets/work/tuitiondesk-a5.webp",
+     "caption": "Duplicate bKash TrxID caught"
+    },
+    {
+     "src": "/assets/work/tuitiondesk-a6.webp",
+     "caption": "Refunds worked out when a tuition ends"
+    },
+    {
+     "src": "/assets/work/tuitiondesk-a7.webp",
+     "caption": "Owner's list of who owes what"
+    }
+   ],
+   "facts": [
+    "Every guardian request, applicant, demo class and media fee from first call to paid",
+    "Duplicate bKash TrxIDs caught before a payment is saved",
+    "Owner app as an Android APK and in the browser"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "Flutter",
+    "Docker"
+   ],
+   "keywords": "টিউশন মিডিয়া টিউটর tuition",
+   "featured": false,
+   "visible": true,
+   "position": 22
+  },
+  {
+   "id": "lokkhobhed",
+   "name": "Lokkhobhed",
+   "bn": "লক্ষ্যভেদ",
+   "kind": "Job exam preparation",
+   "industry": "edu",
+   "promise": "Daily timed MCQ exams for government job candidates, with a merit list.",
+   "who": "BCS, bank and primary job exam candidates.",
+   "status": "demo",
+   "statusLabel": "Live demo",
+   "brand": "#0D6B50",
+   "logo": "/assets/logos/lokkhobhed.webp",
+   "demoUrl": "https://lokkhobhed.147.93.168.43.sslip.io",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Demo mode: the sign-in code is shown on screen.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/lokkhobhed-1.webp",
+     "caption": "Home with today's live exam and free exams"
+    }
+   ],
+   "facts": [
+    "859 original questions",
+    "Public site, student app and admin panel in one Go binary",
+    "Live exams with a countdown and merit list"
+   ],
+   "stack": [
+    "Go",
+    "SQLite",
+    "JavaScript"
+   ],
+   "keywords": "চাকরি পরীক্ষা বিসিএস এমসিকিউ exam mcq",
+   "featured": false,
+   "visible": true,
+   "position": 23
+  },
+  {
+   "id": "darsgah",
+   "name": "Darsgah",
+   "bn": "দরসগাহ",
+   "kind": "Madrasa management",
+   "industry": "edu",
+   "promise": "Zakat money can only be spent where it is allowed, and every taka of a madrasa's funds is accounted for.",
+   "who": "Qawmi residential and hifz madrasas, 80 to 600 students.",
+   "status": "proto",
+   "statusLabel": "Prototype",
+   "brand": "#3E3A8C",
+   "logo": "",
+   "demoUrl": "https://darsgah.dcampusbd.com",
+   "demoLabel": "Try the prototype",
+   "login": "",
+   "loginNote": "Switch between principal, office, teacher and collector from the left panel.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/darsgah-1.webp",
+     "caption": "Principal's home with the Hijri date and today's decisions"
+    },
+    {
+     "src": "/assets/work/darsgah-2.webp",
+     "caption": "Zakat fund: only eligible spending is allowed"
+    },
+    {
+     "src": "/assets/work/darsgah-3.webp",
+     "caption": "Hifz halqa: today's lessons heard, page by page"
+    },
+    {
+     "src": "/assets/work/darsgah-4.webp",
+     "caption": "Desktop view with the role switcher"
+    }
+   ],
+   "facts": [
+    "Fund rules: zakat can't pay salaries or bills, only eligible students",
+    "Offline digital receipt book for donation collectors",
+    "Hifz progress per student, with a link guardians can open",
+    "Hijri and Bangla dates on every screen"
+   ],
+   "stack": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "keywords": "মাদরাসা হিফজ যাকাত madrasa",
+   "featured": false,
+   "visible": true,
+   "position": 24
+  },
+  {
+   "id": "tuitionkhata",
+   "name": "Tuition Khata",
+   "bn": "টিউশন খাতা",
+   "kind": "Tutor's fee and attendance app",
+   "industry": "edu",
+   "promise": "A home tutor sees who has paid this month and reminds the rest in one tap.",
+   "who": "Private tutors and small coaching batches.",
+   "status": "review",
+   "statusLabel": "Play closed test",
+   "brand": "#0E5C3B",
+   "logo": "/assets/logos/tuitionkhata.webp",
+   "demoUrl": "",
+   "demoLabel": "",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [
+    {
+     "label": "Join the testers group",
+     "url": "https://groups.google.com/g/tuitionkhata-testers"
+    },
+    {
+     "label": "Then opt in on Play",
+     "url": "https://play.google.com/apps/testing/app.tuitionkhata.khata"
+    }
+   ],
+   "offer": "৳400 a month, ৳2,160 for 6 months or ৳3,840 for a year.",
+   "note": "Live on the Play closed test, and the APK is a direct download from the server.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/tuitionkhata-1.webp",
+     "caption": "Home: batches, students and SMS balance, with Buy SMS"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-7.webp",
+     "caption": "Student page: tick the due months and collect"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-8.webp",
+     "caption": "Six months of income, all batches or one"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-2.webp",
+     "caption": "Who owes, month by month"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-3.webp",
+     "caption": "Attendance for a batch in one screen"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-4.webp",
+     "caption": "Collect a fee with the number pad"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-5.webp",
+     "caption": "Receipt sent to the guardian by SMS"
+    },
+    {
+     "src": "/assets/work/tuitionkhata-6.webp",
+     "caption": "Batch with each student's paid months"
+    }
+   ],
+   "facts": [
+    "Batches, students, attendance and monthly fees",
+    "Bulk reminders and receipts by SMS",
+    "SMS credits bought in the app with bKash, credited instantly",
+    "Six-month income chart per batch"
+   ],
+   "stack": [
+    "Flutter",
+    "Go",
+    "SQLite",
+    "Android"
+   ],
+   "keywords": "টিউশন টিউটর ফি tutor",
+   "featured": false,
+   "visible": true,
+   "position": 25
+  },
+  {
+   "id": "cjobs",
+   "name": "CJobs",
+   "bn": "সিজবস",
+   "kind": "Small jobs app",
+   "industry": "sales",
+   "promise": "People earn points by doing small, verified jobs, such as setting up shops on our software.",
+   "who": "Students and workers looking for side income, and businesses that post small jobs.",
+   "status": "demo",
+   "statusLabel": "Live · open sign-up",
+   "brand": "#E0201F",
+   "logo": "/assets/logos/cjobs.webp",
+   "demoUrl": "https://cjobs.shishirbd.shop/app/",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Sign up with your own number.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/cjobs-1.webp",
+     "caption": "Sign in on the website"
+    }
+   ],
+   "facts": [
+    "Points for each verified job, convertible to taka above a minimum",
+    "Trust levels that rise with verified work",
+    "Single level only: no pyramid of referrals",
+    "Android app on Play, plus the website"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "Flutter",
+    "PWA"
+   ],
+   "keywords": "কাজ আয় jobs",
+   "featured": false,
+   "visible": true,
+   "position": 26
+  },
+  {
+   "id": "jobab",
+   "name": "Jobab",
+   "bn": "জবাব",
+   "kind": "Page inbox sales assistant",
+   "industry": "sales",
+   "promise": "A Facebook shop's inbox answers at 3 a.m. with real prices and takes the order.",
+   "who": "Facebook and Instagram shops.",
+   "status": "demo",
+   "statusLabel": "Live demo · test mode",
+   "brand": "#262B6B",
+   "logo": "/assets/logos/jobab.webp",
+   "demoUrl": "https://jobab.147.93.168.43.sslip.io/demo",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Write as a customer on the left, watch the shop's inbox on the right.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/jobab-1.webp",
+     "caption": "A customer's question answered with the real price and the product card"
+    }
+   ],
+   "facts": [
+    "Prices and product cards come from the shop's own catalogue, never made up",
+    "Hands the chat to a person when it needs one",
+    "Always says it is an assistant",
+    "Pay per reply, no monthly fee"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "JavaScript",
+    "Playwright"
+   ],
+   "keywords": "ইনবক্স ফেসবুক পেজ inbox facebook",
+   "featured": false,
+   "visible": true,
+   "position": 27
+  },
+  {
+   "id": "daak",
+   "name": "Daak",
+   "bn": "ডাক",
+   "kind": "Phone sales caller",
+   "industry": "sales",
+   "promise": "Calls a business's leads and talks in everyday Bangla, always saying it is a digital assistant.",
+   "who": "Businesses with lists of leads to call, remind or survey.",
+   "status": "demo",
+   "statusLabel": "Live demo · test mode",
+   "brand": "#1E6B52",
+   "logo": "",
+   "demoUrl": "https://daak.147.93.168.43.sslip.io/demo",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Pick a business and take its call in the browser. Calls pause when the voice service is out of credit.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/daak-1.webp",
+     "caption": "Public demo: pick a business and take its call"
+    },
+    {
+     "src": "/assets/work/daak-2.webp",
+     "caption": "Voice choice, own-website option and things to try"
+    }
+   ],
+   "facts": [
+    "Opens every call by saying it is a digital assistant and the call is recorded",
+    "Stops talking about 0.12 s after the customer starts",
+    "Five goals: sell a demo, book, confirm an order, remind a due, survey",
+    "Tested over real encrypted SIP calls from Bangladesh"
+   ],
+   "stack": [
+    "Python",
+    "Asterisk",
+    "SIP",
+    "Docker"
+   ],
+   "keywords": "কল ফোন call",
+   "featured": false,
+   "visible": true,
+   "position": 28
+  },
+  {
+   "id": "checkup",
+   "name": "Checkup",
+   "bn": "চেকআপ",
+   "kind": "Facebook Page audit",
+   "industry": "sales",
+   "promise": "A shop learns where buyers drop off on its Facebook Page, with proof, before spending on ads.",
+   "who": "Facebook shops and small businesses selling through a Page.",
+   "status": "demo",
+   "statusLabel": "Live · taking requests",
+   "brand": "#004AAC",
+   "logo": "/assets/logos/checkup.svg",
+   "demoUrl": "https://checkup.147.93.168.43.sslip.io",
+   "demoLabel": "Visit the site",
+   "login": "",
+   "loginNote": "The site takes real requests: a Page link and a phone number. The report is sent later.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/checkup-1.webp",
+     "caption": "Request a free checkup with just the Page link"
+    },
+    {
+     "src": "/assets/work/checkup-2.webp",
+     "caption": "The same page on a phone"
+    }
+   ],
+   "facts": [
+    "Needs only the public Page link, never a login or password",
+    "Reads the Page, posts, ads and website, then writes a scored Bangla PDF report",
+    "Free score and top three problems; the full report is paid",
+    "Request queue and admin with a notification for every new request"
+   ],
+   "stack": [
+    "Python",
+    "Node.js",
+    "Playwright",
+    "Lighthouse"
+   ],
+   "keywords": "ফেসবুক পেজ অডিট facebook page audit",
+   "featured": false,
+   "visible": true,
+   "position": 29
+  },
+  {
+   "id": "thala",
+   "name": "Thala",
+   "bn": "থালা",
+   "kind": "Food delivery",
+   "industry": "services",
+   "promise": "Food at the shop's own price, every fee shown before checkout, and a credit when it is late.",
+   "who": "Restaurants, riders and hungry customers.",
+   "status": "proto",
+   "statusLabel": "Prototype",
+   "brand": "#0B6E3F",
+   "logo": "/assets/logos/thala.svg",
+   "demoUrl": "https://thala.shishirbd.shop/?tour=1",
+   "demoLabel": "Try the prototype",
+   "login": "",
+   "loginNote": "A guided tour follows one order from customer to restaurant to rider.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/thala-1.webp",
+     "caption": "Restaurant list with delivery time and price"
+    },
+    {
+     "src": "/assets/work/thala-2.webp",
+     "caption": "Menu with the shop's own prices"
+    },
+    {
+     "src": "/assets/work/thala-3.webp",
+     "caption": "Live tracking with the promised time"
+    },
+    {
+     "src": "/assets/work/thala-4.webp",
+     "caption": "Rider app with a new delivery to accept"
+    }
+   ],
+   "facts": [
+    "Four surfaces: customer app, restaurant tablet, rider app and ops console",
+    "All fees shown before checkout; automatic credit for late delivery",
+    "One-tap refunds back to the original payment method",
+    "20-step guided demo across every role"
+   ],
+   "stack": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "keywords": "খাবার ডেলিভারি রেস্তোরাঁ food delivery",
+   "featured": false,
+   "visible": true,
+   "position": 30
+  },
+  {
+   "id": "kanchi",
+   "name": "Kanchi",
+   "bn": "কাঁচি",
+   "kind": "Salon supply store",
+   "industry": "retail",
+   "promise": "Salons buy genuine tools from one seller that stocks, checks and delivers itself.",
+   "who": "Barbershops, beauty parlours and makeup artists.",
+   "status": "proto",
+   "statusLabel": "Prototype",
+   "brand": "#9C2F4A",
+   "logo": "",
+   "demoUrl": "https://kanchi.147.93.168.43.sslip.io/",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Open the buyer app and the warehouse panel from the start page. Data stays in your browser.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/kanchi-1.webp",
+     "caption": "Home with two-tap reorder and today's delivery"
+    },
+    {
+     "src": "/assets/work/kanchi-2.webp",
+     "caption": "Clipper page with bulk price tiers and genuine-stock check"
+    },
+    {
+     "src": "/assets/work/kanchi-3.webp",
+     "caption": "Warehouse ops board: new, packed, with courier, delivered"
+    }
+   ],
+   "facts": [
+    "Bulk tier pricing and two-tap reorder",
+    "Cash on delivery or bKash",
+    "143 browser checks pass against the live site"
+   ],
+   "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "keywords": "সেলুন পার্লার salon",
+   "featured": false,
+   "visible": true,
+   "position": 31
+  },
+  {
+   "id": "orna",
+   "name": "Orna",
+   "bn": "ওড়না",
+   "kind": "Fashion reseller store",
+   "industry": "retail",
+   "promise": "A Facebook page that sells Pakistani dresses gets its own store with honest landed prices.",
+   "who": "Facebook pages that resell Pakistani designer wear.",
+   "status": "proto",
+   "statusLabel": "Demo store",
+   "brand": "#7A4E3A",
+   "logo": "",
+   "demoUrl": "https://orna.shishirbd.shop",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "A sample store: orders do not reach anyone and no money is taken.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/orna-1.webp",
+     "caption": "Store home with the shipment from Lahore"
+    }
+   ],
+   "facts": [
+    "Store plus an admin panel for stock, orders and shipments",
+    "Prices worked out from the Pakistani price with duty",
+    "28 automated tests",
+    "A real backend with bKash is the next step"
+   ],
+   "stack": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "IndexedDB"
+   ],
+   "keywords": "পাকিস্তানি ড্রেস পোশাক fashion",
+   "featured": false,
+   "visible": true,
+   "position": 32
+  },
+  {
+   "id": "shishir",
+   "name": "Shishir",
+   "bn": "শিশির",
+   "kind": "Skincare store",
+   "industry": "retail",
+   "promise": "Genuine skincare with cash on delivery, and a photo of the actual box before you pay.",
+   "who": "Skincare shoppers across Bangladesh.",
+   "status": "demo",
+   "statusLabel": "Live store",
+   "brand": "#3E5A3A",
+   "logo": "/assets/logos/shishir.webp",
+   "demoUrl": "https://shishirbd.shop",
+   "demoLabel": "Visit the store",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/shishir-1.webp",
+     "caption": "Home: see the box before you pay"
+    },
+    {
+     "src": "/assets/work/shishir-2.webp",
+     "caption": "Shop grid with filters, brands and taka prices"
+    },
+    {
+     "src": "/assets/work/shishir-3.webp",
+     "caption": "Product page with size, unit price and benefit"
+    }
+   ],
+   "facts": [
+    "Delivery zones for all 64 districts",
+    "Skin quiz that builds a routine",
+    "Bangla by default with an English toggle",
+    "Order with only a phone number"
+   ],
+   "stack": [
+    "JavaScript",
+    "Python",
+    "Caddy"
+   ],
+   "keywords": "স্কিনকেয়ার skincare",
+   "featured": false,
+   "visible": true,
+   "position": 33
+  },
+  {
+   "id": "nexa",
+   "name": "easyprintBD",
+   "bn": "ইজিপ্রিন্ট",
+   "kind": "Pay-per-print kiosk",
+   "industry": "services",
+   "promise": "Scan the sticker on a printer, upload, pay with bKash and collect the pages. No account.",
+   "who": "Shops that want a self-service printer; students who need a few pages.",
+   "status": "proto",
+   "statusLabel": "Deployed · no printer online",
+   "brand": "#1F5FD6",
+   "logo": "/assets/logos/nexa.webp",
+   "demoUrl": "",
+   "demoLabel": "",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [
+    {
+     "label": "Kiosk page",
+     "url": "https://print.dcampusbd.com/p/"
+    }
+   ],
+   "offer": "",
+   "note": "The print flow opens by scanning a printer's QR sticker, and no printer is online right now.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/nexa-1.webp",
+     "caption": "Scan-to-print: file uploaded, page count and price, pay"
+    },
+    {
+     "src": "/assets/work/nexa-2.webp",
+     "caption": "Live job status while the pages print"
+    }
+   ],
+   "facts": [
+    "Files go straight to storage; the server counts pages itself",
+    "Live job progress over server-sent events",
+    "Unprinted jobs expire after 30 minutes with a full refund",
+    "Linux print agent pulls work over HTTPS and prints through CUPS"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "AWS S3",
+    "Vue 3",
+    "bKash",
+    "CUPS"
+   ],
+   "keywords": "প্রিন্ট print",
+   "featured": false,
+   "visible": true,
+   "position": 34
+  },
+  {
+   "id": "pressmark",
+   "name": "Pressmark",
+   "bn": "প্রেসমার্ক",
+   "kind": "PDF toolkit",
+   "industry": "apps",
+   "promise": "33 PDF tools that work on your own device, so nothing is uploaded.",
+   "who": "Anyone who merges, compresses, signs or converts PDFs.",
+   "status": "demo",
+   "statusLabel": "Live",
+   "brand": "#1D463C",
+   "logo": "/assets/logos/pressmark.svg",
+   "demoUrl": "https://pressmark.dcampusbd.com",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Everything runs in the browser. Files never leave the device.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "Built and tested, not published yet.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/pressmark-1.webp",
+     "caption": "Home: drop any file, 33 tools grouped by job"
+    },
+    {
+     "src": "/assets/work/pressmark-2.webp",
+     "caption": "Compare PDF highlighting changed words between two contract versions"
+    },
+    {
+     "src": "/assets/work/pressmark-3.webp",
+     "caption": "Organize PDF: pages from two files in one grid"
+    }
+   ],
+   "facts": [
+    "Merge, compress, OCR, convert, sign, redact, compare and more",
+    "Compress: 5.7 MB to 628 KB on a photo PDF, text untouched",
+    "OCR in 16 languages",
+    "Installs as an app and works offline"
+   ],
+   "stack": [
+    "TypeScript",
+    "Preact",
+    "pdf.js",
+    "WebAssembly",
+    "PWA"
+   ],
+   "keywords": "পিডিএফ pdf",
+   "featured": false,
+   "visible": true,
+   "position": 35
+  },
+  {
+   "id": "swad",
+   "name": "Swader Map",
+   "bn": "স্বাদের ম্যাপ",
+   "kind": "Viral food map",
+   "industry": "apps",
+   "promise": "Tick the famous food of each of Bangladesh's 64 districts you have eaten and share your map.",
+   "who": "Everyone who has argued about which district's food is best.",
+   "status": "demo",
+   "statusLabel": "Live",
+   "brand": "#C4213F",
+   "logo": "/assets/logos/swad.svg",
+   "demoUrl": "https://amimul1234.github.io/swad/",
+   "demoLabel": "Try it live",
+   "login": "",
+   "loginNote": "Open and tap foods; no sign-in.",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/swad-2.webp",
+     "caption": "Landing: how many districts' famous foods have you eaten"
+    },
+    {
+     "src": "/assets/work/swad-1.webp",
+     "caption": "Personal map card: 27 of 64 districts eaten"
+    },
+    {
+     "src": "/assets/work/swad-3.webp",
+     "caption": "Food checklist grouped by division with ticked dishes"
+    }
+   ],
+   "facts": [
+    "64 districts, 8 divisions",
+    "Shareable map card image made in the browser",
+    "Map data: BBS / OCHA via geoBoundaries",
+    "Format credit: Sabbir Hossien Robin's bd-maps"
+   ],
+   "stack": [
+    "JavaScript",
+    "SVG",
+    "GeoJSON"
+   ],
+   "keywords": "খাবার ম্যাপ জেলা food map",
+   "featured": false,
+   "visible": true,
+   "position": 36
+  },
+  {
+   "id": "rickshaw",
+   "name": "Rickshaw Painter",
+   "bn": "রিকশা পেইন্টার",
+   "kind": "Arcade game",
+   "industry": "apps",
+   "promise": "Paint tins ride a rail around a rickshaw-art panel and you paint it square by square.",
+   "who": "Casual players.",
+   "status": "proto",
+   "statusLabel": "Playable prototype",
+   "brand": "#D9482B",
+   "logo": "",
+   "demoUrl": "https://rickshaw.dcampusbd.com",
+   "demoLabel": "Play it",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "Built, not published yet.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/rickshaw-1.webp",
+     "caption": "Painting the Bagh panel with tins on the rail"
+    },
+    {
+     "src": "/assets/work/rickshaw-2.webp",
+     "caption": "Finished panel card framed as a rickshaw back-plate"
+    }
+   ],
+   "facts": [
+    "9 hand-drawn panels, then endless generated rickshaw motifs",
+    "Boards grow from 8×7 to 17×17",
+    "Finished panels share as a framed image"
+   ],
+   "stack": [
+    "Flutter",
+    "Dart",
+    "AdMob"
+   ],
+   "keywords": "রিকশা গেম game",
+   "featured": false,
+   "visible": true,
+   "position": 37
+  },
+  {
+   "id": "quiltblocks",
+   "name": "Quilt Blocks",
+   "bn": "কুইল্ট ব্লকস",
+   "kind": "Puzzle game",
+   "industry": "apps",
+   "promise": "A calm block puzzle on a board drawn like a hand-stitched kantha quilt.",
+   "who": "Anyone who wants a puzzle with no timer and no lives.",
+   "status": "review",
+   "statusLabel": "Play closed test",
+   "brand": "#151C37",
+   "logo": "/assets/logos/quiltblocks.webp",
+   "demoUrl": "",
+   "demoLabel": "",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [
+    {
+     "label": "Join the Play test",
+     "url": "https://play.google.com/apps/testing/com.amimul.quiltblocks"
+    }
+   ],
+   "offer": "",
+   "note": "Open on Play to testers. Ask by email to be added.",
+   "private": "",
+   "images": [
+    {
+     "src": "/assets/work/quiltblocks-2.webp",
+     "caption": "Mid-game quilt board with three patches to place"
+    },
+    {
+     "src": "/assets/work/quiltblocks-1.webp",
+     "caption": "A clear unstitches lines and chains a ×4 streak"
+    },
+    {
+     "src": "/assets/work/quiltblocks-3.webp",
+     "caption": "New best score card at the end of a round"
+    }
+   ],
+   "facts": [
+    "8×8 board, three pieces at a time",
+    "No timer, no energy, no lives",
+    "Works fully offline and resumes mid-game",
+    "Listed in 177 countries on the closed track"
+   ],
+   "stack": [
+    "Flutter",
+    "Dart",
+    "Android",
+    "AdMob"
+   ],
+   "keywords": "গেম পাজল game puzzle",
+   "featured": false,
+   "visible": true,
+   "position": 38
+  },
+  {
+   "id": "salesdesk",
+   "name": "Sales Desk",
+   "bn": "সেলস ডেস্ক",
+   "kind": "Tele-sales CRM",
+   "industry": "sales",
+   "promise": "A phone-sales team works one call queue instead of a shared spreadsheet that overwrites itself.",
+   "who": "A phone-sales office with several agents and a manager.",
+   "status": "use",
+   "statusLabel": "Running for a client",
+   "brand": "#2F3B4C",
+   "logo": "",
+   "demoUrl": "",
+   "demoLabel": "",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "Client system. Screens and name stay private.",
+   "images": [],
+   "facts": [
+    "9,634 leads moved over from the client's sheet",
+    "Agents log a call result in one tap; the manager sees team performance",
+    "Nothing can be deleted: records close, reopen and merge",
+    "Instant search across every lead and comment",
+    "Keyboard-first for agents on a desk"
+   ],
+   "stack": [
+    "Go",
+    "MySQL",
+    "JavaScript",
+    "PWA"
+   ],
+   "keywords": "সেলস কল সিআরএম crm",
+   "featured": false,
+   "visible": true,
+   "position": 39
+  },
+  {
+   "id": "vending",
+   "name": "Vending machine server",
+   "bn": "ভেন্ডিং সার্ভার",
+   "kind": "Vending machine platform",
+   "industry": "services",
+   "promise": "A vending company runs its machines and bKash sales on its own server.",
+   "who": "A vending machine operator replacing a third-party platform.",
+   "status": "use",
+   "statusLabel": "Running for a client",
+   "brand": "#5B4BB7",
+   "logo": "",
+   "demoUrl": "",
+   "demoLabel": "",
+   "login": "",
+   "loginNote": "",
+   "guide": "",
+   "links": [],
+   "offer": "",
+   "note": "",
+   "private": "Client system. Screens and name stay private.",
+   "images": [],
+   "facts": [
+    "Speaks the machines' existing firmware protocol, so nothing in the field had to change",
+    "bKash payment, then the machine turns the spring in about 2 seconds",
+    "Packaged to run on the client's own server and domain",
+    "First real sale on 12 October 2026"
+   ],
+   "stack": [
+    "Go",
+    "MQTT",
+    "bKash",
+    "Docker",
+    "ESP32"
+   ],
+   "keywords": "ভেন্ডিং মেশিন বিকাশ",
+   "featured": false,
+   "visible": true,
+   "position": 40
+  }
+ ],
+ "projects": [
+  {
+   "id": "premium",
+   "title": "CrackNCode Premium",
+   "image": "/assets/premium-hero.png",
+   "alt": "CrackNCode Premium dashboard",
+   "href": "/premium/",
+   "tags": ["Web Development", "E-commerce"],
+   "external": true,
+   "visible": true
+  },
+  {
+   "id": "saeh",
+   "title": "Sherpur Adhunik Eye Hospital",
+   "image": "/assets/work/checkup-1.webp",
+   "alt": "Sherpur Adhunik Eye Hospital website",
+   "href": "/portfolio/#work",
+   "tags": ["Web Development", "Healthcare"],
+   "external": false,
+   "visible": true
+  },
+  {
+   "id": "cjobs",
+   "title": "CJobs Platform",
+   "image": "/assets/work/cjobs-1.webp",
+   "alt": "C Jobs platform",
+   "href": "/jobs/",
+   "tags": ["Web App", "SaaS Platform"],
+   "external": true,
+   "visible": true
+  },
+  {
+   "id": "medifisab",
+   "title": "Medifisab",
+   "image": "/assets/work/medihisab-a1.webp",
+   "alt": "Medifisab hospital management system",
+   "href": "/software/",
+   "tags": ["SaaS", "Healthcare"],
+   "external": true,
+   "visible": true
+  },
+  {
+   "id": "akhara",
+   "title": "Akhara Gym Management",
+   "image": "/assets/work/akhra-1.webp",
+   "alt": "Akhara gym management system",
+   "href": "/software/",
+   "tags": ["SaaS", "Fitness"],
+   "external": true,
+   "visible": true
+  },
+  {
+   "id": "portfolio",
+   "title": "Portfolio Website",
+   "image": "/assets/portfolio-projects.png",
+   "alt": "Portfolio website design",
+   "href": "/portfolio/",
+   "tags": ["Web Development", "Portfolio"],
+   "external": true,
+   "visible": true
+  }
+ ],
+ "testimonials": []
+}

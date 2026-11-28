@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CrackNCode Admin</title>
+<link rel="stylesheet" href="/admin/admin.css">
+<script src="/admin/admin.js" defer></script>
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="login-form" class="login-card">
+    <div class="brand"><b>C</b>RACK<b>N</b>CODE <small>Admin</small></div>
+    <h1>Sign in</h1>
+    <label>Username<input name="username" autocomplete="username" required value="admin"></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <p class="error" id="login-error" role="alert"></p>
+    <button class="btn primary" type="submit">Sign in</button>
+  </form>
+</div>
+<div id="shell" class="shell" hidden>
+  <aside class="side">
+    <div class="brand"><b>C</b>RACK<b>N</b>CODE <small>Admin</small></div>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="side-foot">
+      <a class="btn ghost" href="/portfolio/" target="_blank" rel="noopener">View site ↗</a>
+      <button class="btn ghost" id="logout" type="button">Sign out</button>
+    </div>
+  </aside>
+  <main id="view" class="view" tabindex="-1"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="editor" class="editor"><form id="editor-form" method="dialog"></form></dialog>
+<dialog id="preview" class="preview-dialog"><header class="pv-head"><h2>Section preview</h2><button type="button" class="btn small ghost" data-close-preview aria-label="Close preview">✕</button></header><div class="pv-body" id="preview-body"></div></dialog>
+</body>
+</html>
